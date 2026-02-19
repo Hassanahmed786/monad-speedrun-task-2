@@ -19,12 +19,11 @@ This contract can be used as a base for various NFT projects, such as:
 
 ## Deployment
 
-The contract was successfully compiled and deployed using the Remix IDE.
+The contract was successfully deployed to the **Monad Testnet**.
 
-**Due to the instability of the public Monad testnet at the time of deployment, the contract was deployed to the Remix Virtual Machine (VM) for verification.**
-
-- **Contract Address (Remix VM):** `0xd9145CCE52D386f254917e481eB44e9943F39138`
-- **Monad Explorer Link:** N/A (Address is on a local Remix VM, not the public testnet)
+- **Network:** Monad Testnet (Chain ID: 10143)
+- **Contract Address:** `0x070E169274ef7bBC766443783F77f20bc14EFbd5`
+- **Monad Explorer Link:** [View on Monad Explorer](https://testnet.monadexplorer.com/address/0x070E169274ef7bBC766443783F77f20bc14EFbd5)
 
 ## How to Use
 
